@@ -13,10 +13,11 @@ is already empty), a sleepy moon outside the window, and an OPEN 24H sign
 glowing against the cold blue night. Her only thought: "next customer...
 please be a dream."
 
-The whole 1024×1024 illustration is drawn procedurally with Pillow shapes —
-no external images or font files. The scene is built up in layers
-(background, window, shelves, clock, cat, counter, register, scanner,
-coffee) at double resolution and downscaled for smooth edges.
+The 1024×1024 illustration ships in this repository as `entry.png`. It was
+drawn procedurally in layers (background, window, shelves, clock, cat,
+counter, register, scanner, coffee) at double resolution and downscaled for
+smooth edges; `main.py` itself needs only the Python standard library and
+copies the bundled image to the output folder.
 
 ## Run it
 
